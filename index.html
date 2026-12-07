@@ -7,35 +7,32 @@
 <meta name="description" content="Portfolio de Yassir Aboulfarah, étudiant en BTS SIO option SLAM à Marseille (Java, PHP / SQL). Développeur IA et automatisation, en stage chez KMS de janvier à mars 2027, en recherche d'alternance en Île-de-France dès septembre 2027.">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="os.css">
+<link rel="stylesheet" href="os-style.css">
 </head>
 <body>
-<div id="boot" aria-hidden="true"><pre id="boot-txt"></pre></div>
-<header class="topbar">
-  <span class="tb-left"><b>YassirOS</b> <span class="tb-sep">|</span> <span class="tb-txt">Dev IA &amp; automatisation · BTS SIO SLAM</span></span>
-  <span class="tb-mid">Double-clique une icône ou tape <code>help</code> dans le terminal</span>
-  <span class="tb-right"><span id="clock"></span></span>
-</header>
-<main id="desktop">
-<div class="icons">
-<button class="icon" data-open="profil"><span class="ico-g">👤</span><span class="ico-l">Profil</span></button>
-<button class="icon" data-open="experiences"><span class="ico-g">💼</span><span class="ico-l">Expériences</span></button>
-<button class="icon" data-open="projets"><span class="ico-g">📁</span><span class="ico-l">Projets</span></button>
-<button class="icon" data-open="competences"><span class="ico-g">🛠</span><span class="ico-l">Compétences</span></button>
-<button class="icon" data-open="formation"><span class="ico-g">🎓</span><span class="ico-l">Formation</span></button>
-<button class="icon" data-open="veille"><span class="ico-g">📡</span><span class="ico-l">Veille</span></button>
-<button class="icon" data-open="reseaux"><span class="ico-g">🌐</span><span class="ico-l">Réseaux</span></button>
-<button class="icon" data-open="conclusion"><span class="ico-g">✔</span><span class="ico-l">Bilan</span></button>
-<button class="icon" data-open="terminal"><span class="ico-g">&gt;_</span><span class="ico-l">Terminal</span></button>
-<a class="icon" href="CV_Yassir_Aboulfarah.pdf" download><span class="ico-g">📄</span><span class="ico-l">CV.pdf</span></a>
-</div>
-<article class="win term-win" id="w-terminal" aria-label="~ (bash)">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~ (bash)</span></div>
-  <div class="win-body"><div class="term" id="term"><div id="term-out"></div><form id="term-form" autocomplete="off"><label for="term-in" class="prompt">yassir@portfolio:~$</label><input id="term-in" spellcheck="false" aria-label="Commande"></form></div></div>
-</article>
-<article class="win " id="w-profil" aria-label="~/profil.txt">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/profil.txt</span></div>
-  <div class="win-body"><section id="hero">
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><b>YassirOS</b> <span class="os-sep">|</span> yassir@portfolio</div>
+  <ul class="nav-ul">
+    <li><a href="#hero">Profil</a></li>
+    <li><a href="#experiences">Expériences</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#formation">Formation</a></li>
+    <li><a href="#veille">Veille</a></li>
+    <li><a href="#reseaux">Réseaux</a></li>
+    <li><a href="#conclusion">Bilan</a></li>
+  </ul>
+  <span id="clock" class="os-clock"></span>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/profil.txt</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/profil.txt</p>
   <div class="hero-wrap">
     <div>
       <p class="hero-tag">BTS SIO option SLAM · 2e année · Marseille</p>
@@ -90,19 +87,34 @@
       </div>
     </div>
   </div>
+
+    </div>
+  </div>
 </section>
+
+<!-- PROJET PRO -->
 <section id="projet-pro">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/projet-pro.md</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/projet-pro.md</p>
   <div class="wrap">
     <div class="proj-card wide reveal">
       <div class="proj-title">Mon projet professionnel : Forward Deployed Engineer</div>
       <div class="proj-desc">Un Forward Deployed Engineer est un développeur qui travaille directement chez le client : il comprend son besoin, adapte et intègre une solution (souvent à base d'IA) et l'accompagne jusqu'en production. C'est ce que j'ai commencé à faire chez Novarig en déployant sur site, et ce que je poursuis avec mon stage en IA et automatisation chez KMS. Mes domaines préférés : l'automatisation, l'IA appliquée et la sécurité des applications. Je veux progresser en back-end, en API et en intégration de modèles d'IA, notamment le RAG.</div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-experiences" aria-label="~/experiences/">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/experiences/</span></div>
-  <div class="win-body"><section id="experiences">
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPÉRIENCES -->
+<section id="experiences">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/experiences/</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> ls ~/experiences/</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">01 —</span>
@@ -155,11 +167,17 @@
       </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-projets" aria-label="~/projets/">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/projets/</span></div>
-  <div class="win-body"><section id="projets">
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/projets/</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> ls ~/projets/</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">02 —</span>
@@ -294,11 +312,17 @@
       </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-competences" aria-label="~/competences.md">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/competences.md</span></div>
-  <div class="win-body"><section id="competences">
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="competences">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/competences.md</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/competences.md</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">03 —</span>
@@ -397,11 +421,17 @@
       </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-formation" aria-label="~/formation.log">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/formation.log</span></div>
-  <div class="win-body"><section id="formation">
+
+    </div>
+  </div>
+</section>
+
+<!-- FORMATION -->
+<section id="formation">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/formation.log</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/formation.log</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">04 —</span>
@@ -428,11 +458,17 @@
       </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-veille" aria-label="~/veille/rag.rss">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/veille/rag.rss</span></div>
-  <div class="win-body"><section id="veille">
+
+    </div>
+  </div>
+</section>
+
+<!-- VEILLE -->
+<section id="veille">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/veille/rag.rss</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/veille/rag.rss</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">05 —</span>
@@ -503,11 +539,17 @@
         </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-reseaux" aria-label="~/reseaux.lnk">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/reseaux.lnk</span></div>
-  <div class="win-body"><section id="reseaux">
+
+    </div>
+  </div>
+</section>
+
+<!-- RÉSEAUX -->
+<section id="reseaux">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/reseaux.lnk</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/reseaux.lnk</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">06 —</span>
@@ -527,11 +569,17 @@
       </div>
     </div>
   </div>
-</section></div>
-</article>
-<article class="win " id="w-conclusion" aria-label="~/bilan.txt">
-  <div class="win-bar"><span class="dots"><button class="d d-x" data-close aria-label="Fermer"></button><button class="d d-m" data-min aria-label="Réduire"></button><button class="d d-f" data-max aria-label="Agrandir"></button></span><span class="win-title">yassir@portfolio: ~/bilan.txt</span></div>
-  <div class="win-body"><section id="conclusion">
+
+    </div>
+  </div>
+</section>
+
+<!-- CONCLUSION -->
+<section id="conclusion">
+  <div class="oswin reveal">
+    <div class="win-bar"><span class="dots"><i class="d-x"></i><i class="d-m"></i><i class="d-f"></i></span><span class="win-title">yassir@portfolio: ~/bilan.txt</span></div>
+    <div class="win-body">
+      <p class="cmd-line"><span class="pr">yassir@portfolio:~$</span> cat ~/bilan.txt</p>
   <div class="wrap">
     <div class="s-head reveal">
       <span class="s-num">07 —</span>
@@ -548,20 +596,18 @@
       </ul>
     </div>
   </div>
-</section></div>
-</article>
-</main>
-<nav class="dock" aria-label="Applications">
-<button data-open="terminal" title="Terminal"><span>&gt;_</span><em>Terminal</em></button>
-<button data-open="profil" title="Profil"><span>👤</span><em>Profil</em></button>
-<button data-open="experiences" title="Expériences"><span>💼</span><em>Expériences</em></button>
-<button data-open="projets" title="Projets"><span>📁</span><em>Projets</em></button>
-<button data-open="competences" title="Compétences"><span>🛠</span><em>Compétences</em></button>
-<button data-open="formation" title="Formation"><span>🎓</span><em>Formation</em></button>
-<button data-open="veille" title="Veille"><span>📡</span><em>Veille</em></button>
-<button data-open="reseaux" title="Réseaux"><span>🌐</span><em>Réseaux</em></button>
-<button data-open="conclusion" title="Bilan"><span>✔</span><em>Bilan</em></button>
-</nav>
-<script src="os.js"></script>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-copy">© 2026 — Yassir Aboulfarah — BTS SIO SLAM, Marseille</div>
+  <div class="f-contact"><a href="mailto:yassiraboulfarah12@gmail.com">yassiraboulfarah12@gmail.com</a> &nbsp;·&nbsp; <a href="https://github.com/Yassir-aboulfarah" target="_blank" rel="noopener">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/yassir-aboulfarah-7b1855335/" target="_blank" rel="noopener">LinkedIn</a></div>
+</footer>
+
+<script src="script.js"></script>
+<script>(function(){var c=document.getElementById("clock");function t(){c.textContent=new Date().toLocaleString("fr-FR",{weekday:"short",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});}if(c){t();setInterval(t,30000);}})();</script>
 </body>
 </html>
