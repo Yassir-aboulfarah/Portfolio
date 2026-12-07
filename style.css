@@ -226,3 +226,36 @@ footer { border-top:1px solid var(--border); padding:1.8rem 3.5rem; max-width:11
 .social-btns { flex-wrap:wrap; }
 .social-btn.cv { border-color:var(--red-dark); color:var(--text); }
 .social-btn.cv:hover { border-color:var(--red); color:var(--white); background:var(--red-dim); }
+
+
+/* ═══════════════════════════════════════════
+   FICHES PROJET, TABLEAUX, VEILLE
+═══════════════════════════════════════════ */
+.todo { color:var(--red); font-family:var(--mono); font-size:.72rem; border:1px dashed var(--red-dark); padding:0 .35rem; border-radius:2px; }
+.fiche { margin-top:.4rem; border-top:1px solid var(--border); padding-top:.8rem; }
+.fiche summary { cursor:pointer; font-family:var(--mono); font-size:.66rem; letter-spacing:2px; text-transform:uppercase; color:var(--red); list-style:none; }
+.fiche summary::-webkit-details-marker { display:none; }
+.fiche summary::before { content:'+ '; }
+.fiche[open] summary::before { content:'− '; }
+.fiche-table, .sk-table { width:100%; border-collapse:collapse; font-size:.85rem; line-height:1.65; }
+.fiche-table { margin-top:.9rem; }
+.fiche-table th, .fiche-table td, .sk-table th, .sk-table td { text-align:left; vertical-align:top; padding:.55rem .7rem; border-bottom:1px solid var(--border); }
+.fiche-table th { width:30%; font-family:var(--mono); font-size:.64rem; letter-spacing:1px; text-transform:uppercase; color:var(--muted); font-weight:500; }
+.fiche-table td, .sk-table td { color:var(--dim); }
+.sk-table tr:first-child th { font-family:var(--mono); font-size:.62rem; letter-spacing:2px; text-transform:uppercase; color:var(--red); font-weight:500; border-bottom:1px solid var(--red-dark); }
+.sk-table td:first-child { color:var(--white); }
+.fiche-table a, .sk-table a { color:var(--white); }
+.table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--border); margin-bottom:2.5rem; }
+.sk-legend { font-family:var(--mono); font-size:.66rem; color:var(--muted); margin:-.5rem 0 1rem; line-height:1.8; }
+#veille .proj-card.wide, #veille .proj-card.wide + .proj-card { margin-bottom:2rem; }
+.veille-grid { grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); }
+@media(max-width:600px){
+  .fiche-table th { width:38%; }
+  .sk-table { font-size:.78rem; }
+}
+
+.preuve { margin:1rem 0 .4rem; border:1px solid var(--border); background:#000; }
+.preuve img { display:block; width:100%; height:auto; }
+.preuve figcaption { font-family:var(--mono); font-size:.66rem; color:var(--muted); padding:.55rem .7rem; line-height:1.6; border-top:1px solid var(--border); }
+#projet-pro { padding-top:0; }
+.fiche-table code { font-size:.75rem; color:var(--white); word-break:break-all; }
