@@ -221,38 +221,7 @@
       </div>
       <div class="proj-card">
         <div class="proj-top">
-          <div class="proj-meta"><span class="proj-num">PROJET 02</span><span class="date-tag">Nov. 2026</span></div>
-          <span class="proj-link">Dépôt privé (TP)</span>
-        </div>
-        <div class="proj-title">KinéGest — corriger les injections SQL</div>
-        <div class="proj-ctx">TP4 · BTS SIO SLAM, bloc 3 cybersécurité · individuel</div>
-        <ul class="tl-list">
-          <li>Application d'un cabinet de kinésithérapie, en PHP / PDO et en Java / JDBC.</li>
-          <li>Symptômes : patients introuvables, connexion impossible, tris qui plantent. Cause commune : une injection SQL.</li>
-          <li>Correction par requêtes préparées et liste blanche, prouvée par les tests automatiques.</li>
-        </ul>
-        <figure class="preuve"><img src="img/tp4-recherche.png" alt="Après correction, la recherche « D' » trouve D'Almeida : l'apostrophe ne casse plus la requête." loading="lazy"><figcaption>Après correction, la recherche « D' » trouve D'Almeida : l'apostrophe ne casse plus la requête.</figcaption></figure>
-        <div class="proj-tags"><span class="ptag">PHP</span><span class="ptag">PDO</span><span class="ptag">Java</span><span class="ptag">JDBC</span><span class="ptag">SQLite</span><span class="ptag">PHPUnit</span><span class="ptag">Maven</span><span class="ptag">OWASP</span></div>
-      <details class="fiche">
-        <summary>Fiche complète du projet</summary>
-        <table class="fiche-table">
-          <tr><th>Nom et date</th><td>KinéGest, TP4 « Sécuriser l'accès aux données » · novembre 2026</td></tr>
-          <tr><th>Type</th><td>Projet individuel · BTS SIO 2e année, bloc 3 cybersécurité</td></tr>
-          <tr><th>Contexte et besoin</th><td>Le cabinet Kinéo utilise KinéGest. Des patients au nom avec apostrophe (D'Almeida, N'Diaye) étaient introuvables, un utilisateur ne pouvait pas se connecter et certains tris plantaient.</td></tr>
-          <tr><th>Objectifs</th><td>Trouver la faille commune, la corriger dans les deux versions (PHP et Java) et le prouver par les tests.</td></tr>
-          <tr><th>Environnement</th><td>PHP 8 / PDO, Java / JDBC, SQLite (MariaDB en option), PHPUnit, Maven, GitHub Codespaces, intégration continue GitHub Actions</td></tr>
-          <tr><th>Travail réalisé</th><td>Lancement des tests (4 erreurs, 2 échecs au départ), revue de code des requêtes, diagnostic : les saisies étaient collées dans le SQL, puis correction et nouveau passage des tests.</td></tr>
-          <tr><th>Ma contribution</th><td>Projet réalisé seul : diagnostic et correction en PHP et en Java.</td></tr>
-          <tr><th>Difficultés et solutions</th><td>Le tri (ORDER BY) ne peut pas utiliser un paramètre de requête préparée : j'ai mis une liste blanche des colonnes autorisées, avec un tri par défaut si la valeur est inconnue.</td></tr>
-          <tr><th>Résultat</th><td>12 tests PHPUnit au vert (21 assertions), y compris « un login avec apostrophe se connecte ».</td></tr>
-          <tr><th>Preuves</th><td>Captures ci-dessus · extrait de ma correction :<br><code>$stmt = $this-&gt;pdo-&gt;prepare("... WHERE nom LIKE :texte");</code><br><code>if (!in_array($tri, $colonnesAutorisees, true)) { $tri = 'nom'; }</code></td></tr>
-          <tr><th>Bilan</th><td>Techniques : requêtes préparées, liste blanche, tests de sécurité · Personnels : méthode de diagnostic · Professionnels : une faille peut d'abord apparaître comme un simple bug.</td></tr>
-        </table>
-      </details>
-      </div>
-      <div class="proj-card">
-        <div class="proj-top">
-          <div class="proj-meta"><span class="proj-num">PROJET 03</span><span class="date-tag">Déc. 2026</span></div>
+          <div class="proj-meta"><span class="proj-num">PROJET 02</span><span class="date-tag">Déc. 2026</span></div>
           <span class="proj-link">Dépôt privé (TP)</span>
         </div>
         <div class="proj-title">KinéGest — auditer les droits de la base</div>
@@ -282,7 +251,7 @@
       </div>
       <div class="proj-card">
         <div class="proj-top">
-          <div class="proj-meta"><span class="proj-num">PROJET 04</span><span class="date-tag">Nov. → déc. 2026</span></div>
+          <div class="proj-meta"><span class="proj-num">PROJET 03</span><span class="date-tag">Nov. → déc. 2026</span></div>
           <a href="https://github.com/Yassir-aboulfarah/mud-dart-tp6" target="_blank" rel="noopener" class="proj-link">↗ Code source</a>
         </div>
         <div class="proj-title">MUD — jeu d'aventure textuel en Dart</div>
@@ -366,10 +335,10 @@
     <table class="sk-table">
       <tr><th>Compétence</th><th>Domaine</th><th>Niveau</th><th>Exemple qui le justifie</th></tr>
       <tr><td>Programmation orientée objet (Java)</td><td>Développement</td><td>Bon</td><td>WORDBOXD : application Java Swing en MVC</td></tr>
-      <tr><td>Tests unitaires et TDD</td><td>Qualité logicielle</td><td>Bon</td><td>Tests de la classe Media (WORDBOXD), 12 tests PHPUnit au vert (KinéGest), MUD en TDD</td></tr>
+      <tr><td>Tests unitaires et TDD</td><td>Qualité logicielle</td><td>Bon</td><td>Tests de la classe Media (WORDBOXD), MUD en TDD</td></tr>
       <tr><td>SQL et modélisation</td><td>Bases de données</td><td>Intermédiaire</td><td>Droits, vues et comptes MariaDB (TP5 : 10/10) ; modélisation MCD</td></tr>
-      <tr><td>PHP / PDO</td><td>Développement web</td><td>Intermédiaire</td><td>KinéGest : requêtes préparées PDO et liste blanche</td></tr>
-      <tr><td>Sécurité applicative (OWASP)</td><td>Sécurité</td><td>Intermédiaire</td><td>Injections SQL corrigées (TP4), moindre privilège (TP5)</td></tr>
+      <tr><td>PHP / PDO</td><td>Développement web</td><td>Intermédiaire</td><td>Requêtes préparées PDO vues en cours de cybersécurité (OWASP)</td></tr>
+      <tr><td>Sécurité applicative (OWASP)</td><td>Sécurité</td><td>Intermédiaire</td><td>Moindre privilège sur les comptes MariaDB (TP5 : 10/10)</td></tr>
       <tr><td>HTML / CSS</td><td>Développement web</td><td>Bon</td><td>Ce portfolio, conçu et déployé sur Vercel</td></tr>
       <tr><td>JavaScript</td><td>Développement web</td><td>Débutant</td><td>Animations et navigation de ce portfolio</td></tr>
       <tr><td>Git / GitHub / GitLab</td><td>Travail collaboratif</td><td>Intermédiaire</td><td>Dépôts WORDBOXD (GitLab) et MUD (GitHub)</td></tr>
@@ -390,7 +359,6 @@
       <tr><td>Eclipse / IntelliJ IDEA</td><td>Développement Java</td><td>Formation (BUT)</td><td>Intermédiaire</td><td>Développement de WORDBOXD sous Eclipse</td></tr>
       <tr><td>WampServer</td><td>Serveur local (Apache, PHP, MariaDB)</td><td>Formation (BTS)</td><td>Intermédiaire</td><td>TP5 : base KinéGest et ses comptes</td></tr>
       <tr><td>phpMyAdmin / MySQL Workbench</td><td>Administration de bases</td><td>Formation (BTS)</td><td>Intermédiaire</td><td>Exécution et contrôle de correction.sql</td></tr>
-      <tr><td>PHPUnit / Maven</td><td>Tests automatiques</td><td>Formation (BTS)</td><td>Intermédiaire</td><td>12 tests de sécurité au vert sur KinéGest</td></tr>
       <tr><td>Postman / n8n</td><td>Tests d'API, automatisation</td><td>Personnel</td><td>Débutant</td><td>Tests de requêtes et premiers workflows</td></tr>
       <tr><td>Visual Paradigm</td><td>Diagrammes UML</td><td>Formation (BUT)</td><td>Intermédiaire</td><td>Diagramme de classes de WORDBOXD</td></tr>
       <tr><td>Visual Studio Code</td><td>Développement et débogage</td><td>Formation et projets</td><td>Bon</td><td>Développement de ce portfolio (Codespaces)</td></tr>
@@ -533,7 +501,7 @@
           <ul class="tl-list">
             <li><strong>Résumé :</strong> L'OWASP classe les faiblesses des bases de vecteurs parmi les 10 risques majeurs des applications à base de LLM : fuite de données entre utilisateurs, empoisonnement de la base de connaissances avec des instructions cachées, reconstitution du texte d'origine à partir des embeddings.</li>
             <li><strong>Intérêt :</strong> Un RAG d'entreprise donne au modèle l'accès à des documents internes : sans contrôle des droits, il peut en divulguer.</li>
-            <li><strong>Mon avis :</strong> Je fais le lien avec mes TP KinéGest : comme pour l'injection SQL et les droits MariaDB, il faut filtrer les entrées et appliquer le moindre privilège, ici dans la base de vecteurs.</li>
+            <li><strong>Mon avis :</strong> Je fais le lien avec mon TP sur les droits MariaDB : il faut filtrer les entrées et appliquer le moindre privilège, ici dans la base de vecteurs.</li>
           </ul>
           <a href="https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/" target="_blank" rel="noopener" class="proj-link">↗ Lire l'article</a>
         </div>
@@ -589,7 +557,7 @@
     <div class="proj-card wide reveal">
       <ul class="tl-list">
         <li><strong>Compétences les plus développées :</strong> programmation objet, tests automatiques et sécurité des données (injections SQL, droits des comptes).</li>
-        <li><strong>Ce qui m'a le plus apporté :</strong> le stage chez Novarig, parce que j'ai livré une solution directement chez un client, et les TP KinéGest, qui m'ont montré qu'un bug peut cacher une faille.</li>
+        <li><strong>Ce qui m'a le plus apporté :</strong> le stage chez Novarig, parce que j'ai livré une solution directement chez un client, et le TP sur les droits de la base KinéGest, qui m'a appris le principe du moindre privilège.</li>
         <li><strong>À améliorer :</strong> le back-end, les API et l'intégration de l'IA dans des applications réelles.</li>
         <li><strong>Après le BTS :</strong> une L3 MIAGE en alternance en Île-de-France dès septembre 2027, comme développeur IA et automatisation.</li>
         <li><strong>Objectifs :</strong> à court terme, réussir mon stage chez KMS et obtenir les certifications Anthropic ; à moyen terme, devenir Forward Deployed Engineer.</li>
